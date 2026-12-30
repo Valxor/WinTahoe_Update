@@ -1,6 +1,82 @@
 {
   "versions": [
     {
+      "version": "1.1",
+      "date": "2026-12-30",
+      "title": {
+        "en": "WinTahoe speaks your language.",
+        "fr": "WinTahoe parle votre langue.",
+        "es": "WinTahoe habla su idioma.",
+        "de": "WinTahoe spricht Ihre Sprache.",
+        "pt": "O WinTahoe fala o seu idioma.",
+        "pl": "WinTahoe mówi w Twoim języku.",
+        "cs": "WinTahoe mluví vaším jazykem.",
+        "tr": "WinTahoe sizin dilinizi konuşuyor.",
+        "uk": "WinTahoe розмовляє вашою мовою.",
+        "ru": "WinTahoe говорит на вашем языке.",
+        "ar": "WinTahoe يتحدث لغتك.",
+        "ja": "WinTahoe があなたの言語に対応しました。",
+        "ko": "WinTahoe가 사용자의 언어로 표시됩니다.",
+        "zh": "WinTahoe 支持您的语言。",
+        "zh-TW": "WinTahoe 支援您的語言。"
+      },
+      "new": [
+        {
+          "en": "Every window is translated into 15 languages; choose yours in Settings › Language",
+          "fr": "Toutes les fenêtres sont traduites en 15 langues ; la langue se choisit dans Réglages › Langue",
+          "es": "Todas las ventanas están traducidas a 15 idiomas; elija el suyo en Ajustes › Idioma",
+          "de": "Alle Fenster sind in 15 Sprachen übersetzt; wählen Sie Ihre unter Einstellungen › Sprache",
+          "pt": "Todas as janelas estão traduzidas em 15 idiomas; escolha o seu em Ajustes › Idioma",
+          "pl": "Wszystkie okna są przetłumaczone na 15 języków; wybierz swój w Ustawienia › Język",
+          "cs": "Všechna okna jsou přeložena do 15 jazyků; svůj vyberete v Nastavení › Jazyk",
+          "tr": "Tüm pencereler 15 dile çevrildi; dilinizi Ayarlar › Dil bölümünden seçin",
+          "uk": "Усі вікна перекладено 15 мовами; оберіть свою в Параметри › Мова",
+          "ru": "Все окна переведены на 15 языков; свой выбирается в Настройки › Язык",
+          "ar": "كل النوافذ مترجمة إلى 15 لغة؛ اختر لغتك من الإعدادات › اللغة",
+          "ja": "すべてのウィンドウを 15 言語に翻訳しました。言語は「設定」›「言語」で選べます",
+          "ko": "모든 창을 15개 언어로 번역했습니다. 설정 › 언어에서 고를 수 있습니다",
+          "zh": "所有窗口都已翻译成 15 种语言，可在“设置”›“语言”中选择",
+          "zh-TW": "所有視窗都已翻譯成 15 種語言，可在「設定」›「語言」中選擇"
+        },
+        {
+          "en": "The Spotify widget and the names of the keyboard shortcuts are translated too",
+          "fr": "Le widget Spotify et les noms des raccourcis clavier sont traduits eux aussi",
+          "es": "El widget de Spotify y los nombres de los atajos de teclado también están traducidos",
+          "de": "Auch das Spotify-Widget und die Namen der Tastenkürzel sind übersetzt",
+          "pt": "O widget do Spotify e os nomes dos atalhos de teclado também foram traduzidos",
+          "pl": "Widżet Spotify i nazwy skrótów klawiszowych też są przetłumaczone",
+          "cs": "Přeložen je i widget Spotify a názvy klávesových zkratek",
+          "tr": "Spotify araç takımı ve klavye kısayollarının adları da çevrildi",
+          "uk": "Віджет Spotify і назви сполучень клавіш також перекладено",
+          "ru": "Виджет Spotify и названия сочетаний клавиш тоже переведены",
+          "ar": "تُرجمت أيضًا أداة Spotify وأسماء اختصارات لوحة المفاتيح",
+          "ja": "Spotify ウィジェットとキーボード ショートカットの名前も翻訳しました",
+          "ko": "Spotify 위젯과 키보드 단축키 이름도 번역했습니다",
+          "zh": "Spotify 小组件和键盘快捷键名称也已翻译",
+          "zh-TW": "Spotify 小工具和鍵盤快速鍵名稱也已翻譯"
+        }
+      ],
+      "improved": [
+        {
+          "en": "The texts say WinTahoe everywhere",
+          "fr": "Les textes parlent partout de WinTahoe",
+          "es": "Los textos dicen WinTahoe en todas partes",
+          "de": "Die Texte sprechen überall von WinTahoe",
+          "pt": "Os textos dizem WinTahoe em todos os lugares",
+          "pl": "Teksty wszędzie mówią o WinTahoe",
+          "cs": "Texty všude mluví o WinTahoe",
+          "tr": "Metinlerin her yerinde WinTahoe yazıyor",
+          "uk": "У текстах усюди вказано WinTahoe",
+          "ru": "В текстах везде указано WinTahoe",
+          "ar": "تذكر النصوص اسم WinTahoe في كل مكان",
+          "ja": "表記をすべて WinTahoe に統一しました",
+          "ko": "모든 문구에 WinTahoe라고 표시됩니다",
+          "zh": "所有文字都统一为 WinTahoe",
+          "zh-TW": "所有文字都統一為 WinTahoe"
+        }
+      ]
+    },
+    {
       "version": "1.0",
       "date": "2026-12-30",
       "title": {
