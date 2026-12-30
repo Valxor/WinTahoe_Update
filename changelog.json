@@ -1,0 +1,25 @@
+{
+  "versions": [
+    {
+      "version": "1.0",
+      "date": "2026-12-30",
+      "title": "La première version de WinTahoe.",
+      "new": [
+        "Tout Windows au style macOS Tahoe : barre des menus, Dock en verre, Winder, Réglages et recherche au milieu de l’écran",
+        "Moniteur : processeur, mémoire, disques, réseau, carte graphique et températures au même endroit",
+        "Bloc-notes, Calculatrice, Photos, Analyse de disque et Éditeur du Registre refaits dans le même style",
+        "La barre des menus peut se cacher et redescendre quand la souris touche le haut de l’écran",
+        "Installation Complète ou Minimale : les apps Windows remplacées ne sont plus proposées, mais restent sur le PC",
+        "« Ouvrir avec » avec les boutons « Une seule fois » et « Toujours »",
+        "Mises à jour de WinTahoe avec les nouveautés affichées avant d’installer"
+      ],
+      "improved": [
+        "Le pourcentage de la batterie s’affiche dans l’icône",
+        "Le verre de la barre et du Dock est dessiné par le processeur : environ 130 Mo de mémoire en moins"
+      ],
+      "fixed": [
+        "La barre des menus reste lisible par-dessus une fenêtre agrandie"
+      ]
+    }
+  ]
+}
