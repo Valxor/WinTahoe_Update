@@ -1,13 +1,13 @@
 # WinTahoe_Update
 
-Les versions et les mises à jour de [WinTahoe](https://github.com/Valxor/WinTahoe).
+The releases and updates of [WinTahoe](https://github.com/Valxor/WinTahoe).
 
-**[Télécharger la dernière version](https://github.com/Valxor/WinTahoe_Update/releases/latest)** : prendre `WinTahoe.exe` (Windows 11, x64).
+**[Download the latest version](https://github.com/Valxor/WinTahoe_Update/releases/latest)**: take `WinTahoe.exe` (Windows 11, x64).
 
-| Fichier | Contenu |
+| File | Content |
 |---|---|
-| [`changelog.json`](changelog.json) | les nouveautés de chaque version |
-| `WinTahoe.exe` (dans chaque version) | l'installeur, avec tous les programmes |
-| `update.json` et `update.json.sig` (dans chaque version) | la liste des programmes à mettre à jour, leur empreinte et la signature |
+| [`changelog.json`](changelog.json) | what is new in each version, in 15 languages (English first) |
+| `WinTahoe.exe` (in each release) | the installer, with all the programs |
+| `update.json` and `update.json.sig` (in each release) | the programs to update, their hashes and the signature |
 
-WinTahoe lit ces fichiers une fois par jour et refuse une mise à jour dont la signature n'est pas la bonne.
+WinTahoe reads these files once a day and refuses an update whose signature is not the right one.
