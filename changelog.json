@@ -262,6 +262,40 @@
           "ko": "배터리가 없는 PC에서는 배터리 관련 표시가 사라지고, UPS도 배터리로 취급되지 않습니다",
           "zh": "没有电池的电脑不再显示任何电池信息，UPS 也不再被当作电池",
           "zh-TW": "沒有電池的電腦不再顯示任何電池資訊，UPS 也不再被視為電池"
+        },
+        {
+          "en": "The update window no longer says you have the latest version when older apps are installed",
+          "fr": "La fenêtre de mise à jour ne dit plus que vous avez la dernière version quand des apps plus anciennes sont installées",
+          "es": "La ventana de actualización ya no dice que tiene la última versión cuando hay apps más antiguas instaladas",
+          "de": "Das Update-Fenster meldet nicht mehr die neueste Version, wenn ältere Apps installiert sind",
+          "pt": "A janela de atualização já não diz que tem a versão mais recente quando há apps mais antigas instaladas",
+          "pl": "Okno aktualizacji nie informuje już o najnowszej wersji, gdy zainstalowane są starsze aplikacje",
+          "cs": "Okno aktualizace už netvrdí, že máte nejnovější verzi, když jsou nainstalované starší aplikace",
+          "tr": "Güncelleme penceresi, eski uygulamalar yüklüyken artık en son sürüme sahip olduğunuzu söylemiyor",
+          "uk": "Вікно оновлення більше не повідомляє про останню версію, коли встановлено старіші програми",
+          "ru": "Окно обновления больше не сообщает о последней версии, когда установлены более старые программы",
+          "ar": "لم تعد نافذة التحديث تقول إن لديك أحدث إصدار عندما تكون تطبيقات أقدم مثبّتة",
+          "ja": "古いアプリが入っているのに、更新ウィンドウが最新版と表示することはなくなりました",
+          "ko": "이전 버전의 앱이 설치되어 있을 때 업데이트 창이 최신 버전이라고 표시하지 않습니다",
+          "zh": "安装的是旧版应用时，更新窗口不再显示已是最新版本",
+          "zh-TW": "安裝的是舊版應用程式時，更新視窗不再顯示已是最新版本"
+        },
+        {
+          "en": "Uninstalling from Settings no longer ends with an error about a file in use, and leaves no version number behind",
+          "fr": "La désinstallation depuis Réglages ne finit plus sur une erreur de fichier utilisé, et ne laisse plus de numéro de version derrière elle",
+          "es": "Desinstalar desde Configuración ya no termina con un error de archivo en uso ni deja atrás un número de versión",
+          "de": "Die Deinstallation aus den Einstellungen endet nicht mehr mit einem Fehler über eine verwendete Datei und hinterlässt keine Versionsnummer",
+          "pt": "Desinstalar a partir das Configurações já não termina com um erro de ficheiro em uso nem deixa um número de versão para trás",
+          "pl": "Odinstalowanie z Ustawień nie kończy się już błędem o używanym pliku i nie zostawia numeru wersji",
+          "cs": "Odinstalace z Nastavení už nekončí chybou o používaném souboru a nezanechává číslo verze",
+          "tr": "Ayarlar’dan kaldırma artık kullanımdaki dosya hatasıyla bitmiyor ve geride sürüm numarası bırakmıyor",
+          "uk": "Видалення з Параметрів більше не завершується помилкою про зайнятий файл і не залишає номера версії",
+          "ru": "Удаление из Параметров больше не заканчивается ошибкой о занятом файле и не оставляет номера версии",
+          "ar": "لم يعد إلغاء التثبيت من الإعدادات ينتهي بخطأ ملف قيد الاستخدام، ولا يترك رقم إصدار خلفه",
+          "ja": "設定からのアンインストールが「使用中のファイル」のエラーで終わらなくなり、バージョン番号も残りません",
+          "ko": "설정에서 제거할 때 사용 중인 파일 오류로 끝나지 않으며, 버전 번호도 남지 않습니다",
+          "zh": "从设置中卸载不再以文件被占用的错误结束，也不会留下版本号",
+          "zh-TW": "從設定解除安裝不再以檔案使用中的錯誤結束，也不會留下版本號"
         }
       ]
     },
