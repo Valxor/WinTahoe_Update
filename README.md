@@ -10,4 +10,4 @@ The releases and updates of [WinTahoe](https://github.com/Valxor/WinTahoe).
 | `WinTahoe.exe` (in each release) | the installer, with all the programs |
 | `update.json` and `update.json.sig` (in each release) | the programs to update, their hashes and the signature |
 
-WinTahoe reads these files once a day and refuses an update whose signature is not the right one.
+WinTahoe reads these files every 4 hours and refuses an update whose signature is not the right one.
